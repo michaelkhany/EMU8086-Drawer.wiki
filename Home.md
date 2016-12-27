@@ -18,4 +18,7 @@ It has dirty coding but I think this is enough good for just those less time I s
 Next version should has
 	-installable components for new commands
 	-more interactive suggestion box for completing automatically the orders.
+
+# Captured sample
+![](https://github.com/michaelkhany/EMU8086-Drawer/blob/master/CapturedSample.JPG)
 	
