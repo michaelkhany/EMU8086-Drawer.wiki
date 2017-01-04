@@ -1,4 +1,4 @@
-# emu8086-drawer_v0.9.20161218 [Obviously pr-released in 18 dec. of 2016]
+# emu8086-drawer_v0.9.20161218 [Obviously pr-released in 18 dec. of 2016] developed by Michael Bidollahkhany
 
 After around 4 days serious coding..., ultimately it's done.
 EMU8086-drawer application is an application for converting simple graphical draws and shapes to 8086 assembly code in graphic mode.
